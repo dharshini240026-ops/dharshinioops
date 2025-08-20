@@ -1,0 +1,22 @@
+public interface Drivable {
+    void drive();
+}
+public class Bike implements Drivable {
+    public void drive() {
+        System.out.println("The bike is being driven.");
+    }
+}
+public class Car implements Drivable {
+    public void drive() {
+        System.out.println("The car is being driven.");
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Drivable bike = new Bike();
+        Drivable car = new Car();
+        bike.drive(); 
+        car.drive();  
+    }
+}
+
